@@ -1,0 +1,10 @@
+--- /home/kali/cs422-kernel/main.c.original	2026-12-01 06:55:37.117007568 -0500
++++ /home/kali/cs422-kernel/linux-source-7.2/init/main.c	2026-12-01 07:07:31.976628125 -0500
+@@ -996,6 +996,7 @@
+ 	boot_cpu_init();
+ 	page_address_init();
+ 	pr_notice("%s", linux_banner);
++pr_notice("CS422 Project by Witchayut Silaprom - Custom Kernel Booted\n");
+ 	setup_arch(&command_line);
+ 	mm_core_init_early();
+ 	/* Static keys and static calls are needed by LSMs */

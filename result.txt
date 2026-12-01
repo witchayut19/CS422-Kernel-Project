@@ -1,0 +1,2 @@
+7.2.15-cs422
+[    0.000000] CS422 Project by Witchayut Silaprom - Custom Kernel Booted
